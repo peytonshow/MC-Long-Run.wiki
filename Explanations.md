@@ -3,7 +3,7 @@ Hey! As time went on, and this project started making bigger and bigger changes,
 ***
 
 
-###1.  Removal of most AFK/Infinite Farms (Create and Vanilla)
+### 1.  Removal of most AFK/Infinite Farms (Create and Vanilla)
 
 This one is actually pretty controversial, and I understand why. There were multiple reasons behind this change, most of which reside from the axioms of the project (namely supply chains and no infinite materials), even though they aren't necessarily bad mechanics. Iron in this pack is also a form of currency, as it's proved effective in the past.
 
