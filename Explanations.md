@@ -20,10 +20,10 @@ Method 2 compared to vanilla create is preferable, because it's limited in outpu
 
 Automation long-term shouldn't really approach infinite output from nothing, moreso capacity to produce. In the late game, you wouldn't have a giant, meta cobble farm hooked up to grinding wheels, you would have a larger, and larger drill.
 
-###2.  Villagers
+### 2.  Villagers
 
-###3.  Project Axioms
+### 3.  Project Axioms
 Every time I've tried to follow some set of rules when it comes to making changes, but as time would go on they would gradually start failing. For example, I am opposed to infinite generation of most resources - especially metals, but this is technically still possible by farming Amethysts. Technically, you could set up an infinite farm this way, does this contradict the axiom? Yeah, pretty much. The issue with that axiom is it overlapped almost entirely with the actual thing that I do value, which is giving all materials a clear, and logical origin point. Sure, maybe swirling around gravel in a mixer with a bit of amethyst is unrealistic, but it's way more believable that a giant box that spits out 10k iron an hour.
 
-###4.  Currency
+### 4.  Currency
 Currency is a really, really delicate thing to make actually work. In the real world, money is use
