@@ -32,7 +32,7 @@ For reference, IF = Infinite and F = Finite:
 
 
 ### 3.  Diamonds
-I wanted a way where you could produce diamonds without introducing any really OP recipes that wind up crashing the market, so I've introduced a new item: Moissanite. Moissanite is a sort of middle-ground in terms 'automating' diamonds. They're able to be used in place of diamonds in most recipes (Tools, Trims, Armor, Jukeboxes), however they're incompatible with magic (Enchanting Table, Templates) because they originate from science.
+I wanted a way where you could produce diamonds without introducing any really OP recipes that wind up crashing the market, so I've introduced a new item: Moissanite. Moissanite is a sort of middle-ground in terms 'automating' diamonds (Like Create's Zinc with Iron). They're able to be used in place of diamonds in most recipes (Tools, Trims, Armor, Jukeboxes), however they're incompatible with magic (Enchanting Table, Templates) because they originate from science.
 
 In it's current form, I don't think Moissanite is capable of out-shining diamonds (ゴゴゴ), but will act as a sink for all the coal players will just have lying around, plus it's main use will likely be Drills - which now require Moissanite to craft.
 
