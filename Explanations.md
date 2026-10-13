@@ -1,4 +1,4 @@
-Hey! As time went on, and this project started making bigger and bigger changes, I felt like it would be important to justify those changes rather than leave them in with no explanation. I'll try to go in order from what I consider to be the biggest/most disruptive changes, and gradually touch on smaller, less important ones. I'll also try to explain my methodology across changes. Also, keep in mind this isn't a page dedicated to "explaining the best way there is to do a thing", it's just a breakdown of why I believe certain changes contribute to things I value about the game.
+Hey! As time went on, and this project started making bigger and bigger changes, I felt like it would be important to justify those changes rather than leave them in with no explanation. I'll try to go in order from what I consider to be the biggest/most disruptive changes, and gradually touch on smaller, less important ones. I'll also try to explain my methodology across changes. Also, keep in mind this isn't a page dedicated to "explaining my totally epic best ways to do things", it's just a breakdown of why I believe certain changes contribute to things I value about the game.
 
 ***
 
