@@ -7,7 +7,7 @@ Every time I've tried to follow some set of rules when it comes to making change
 
 ### 2.  Removal of most AFK/Infinite Farms
 
-This one is actually pretty controversial, and I understand why. There were multiple reasons behind this change, most of which reside from the axioms of the project (supply chains and reducing infinite materials). They aren't necessarily bad mechanics, but could fit the idea of the pack better in multiple ways at once. I don't like automation that breaks down into "box that spits out 10k iron an hour" because at some point whatever resource is being automated functionally stops being a resource. I think full automation should mainly be kept to decor items and food, while everything in between is just "processing".
+This one is actually pretty controversial, and I understand why. There were multiple reasons behind this change, but the most glaring of which is balance. They aren't necessarily bad mechanics, but could fit the idea of the pack better in multiple ways at once. I don't like automation that breaks down into "box that spits out 10k iron an hour" because at some point whatever resource is being automated functionally stops being a resource. I think full automation should mainly be kept to decor items and food, while everything in between is just "processing" some materials you get from playing, and progression should just be building more and more on top of your existing ability to process.
 
 Affected farms:
 * Golem Farm -> Iron (Removed iron drop, still drop Roses)
